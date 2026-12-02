@@ -3,7 +3,7 @@
 Karl Reger · Fall 2026
 
 The completed work is `notebooks/homework4.ipynb` (outputs saved from a
-Restart & Run All). It is submitted on Canvas as the notebook file.
+Restart & Run All). It is submitted on Canvas as the notebook file; the repository is at https://github.com/Naalu/sta556-homework-4.
 
 - **Parts 1–2:** Monte Carlo probability and stability for three count
   distributions: Poisson, zero-inflated Poisson, and Arfwedson (classical
